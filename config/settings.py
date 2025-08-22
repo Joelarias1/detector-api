@@ -21,4 +21,10 @@ PREFIJO_POR_DEFECTO = "proof"
 # Configuración de la API
 API_TITLE = "API Detector de Fraude de Pantallas"
 API_DESCRIPTION = "Sube una imagen para analizar si es una foto de una pantalla activa."
-API_VERSION = "1.2.0"
+API_VERSION = "1.3.0"
+
+# Configuración de OCR
+OCR_LANGUAGES = ['es', 'en']  # Idiomas para EasyOCR
+
+# Configuración de rendimiento
+MAX_IMAGE_DIMENSION = 1280  # Dimensión máxima para redimensionar imágenes

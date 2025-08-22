@@ -15,3 +15,12 @@ Pillow
 
 # Para probar la API desde otro script
 requests
+
+# OCR para análisis de texto en pantallas
+easyocr
+
+# Nuevas dependencias para el servicio de OCR
+easyocr
+torch
+torchvision
+torchaudio
