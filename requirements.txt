@@ -6,7 +6,7 @@ uvicorn[standard]
 
 # Librerías de Machine Learning y Visión
 ultralytics
-opencv-python
+opencv-python-headless  
 numpy
 
 # Para manejar la subida de archivos y el formato de imagen
