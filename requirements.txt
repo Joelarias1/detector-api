@@ -1,0 +1,17 @@
+# Framework para la API
+fastapi
+
+# Servidor para ejecutar la API
+uvicorn[standard]
+
+# Librerías de Machine Learning y Visión
+ultralytics
+opencv-python
+numpy
+
+# Para manejar la subida de archivos y el formato de imagen
+python-multipart
+Pillow
+
+# Para probar la API desde otro script
+requests

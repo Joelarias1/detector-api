@@ -1,0 +1,49 @@
+# ## Entornos Virtuales de Python ##
+# Ignora la carpeta del entorno virtual, que contiene todas las librerías instaladas.
+# Esta carpeta nunca debe subirse a Git.
+venv/
+.venv/
+env/
+.env
+
+# ## Caché de Python ##
+# Ignora los archivos de caché y bytecode que Python genera automáticamente.
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ## Dependencias y Artefactos de Construcción ##
+# A veces se generan carpetas de dependencias o builds locales.
+dist/
+build/
+*.egg-info/
+
+# ## Modelos de Machine Learning Descargados ##
+# Ignora los archivos de modelos pesados. Estos se pueden descargar
+# automáticamente por el script la primera vez que se ejecuta.
+*.pt
+*.pth
+*.onnx
+
+# ## Carpetas Específicas del Proyecto ##
+# Ignora las carpetas donde se guardan las imágenes de prueba y las
+# pruebas recibidas por la API. Estos son datos generados, no código fuente.
+imagenes_de_prueba/
+pruebas_recibidas/
+uploads/
+
+# ## Archivos de Configuración de Editores e IDEs ##
+# Ignora las carpetas de configuración que crean editores como VSCode o PyCharm.
+.vscode/
+.idea/
+
+# ## Archivos del Sistema Operativo ##
+# Ignora los archivos de metadatos que generan macOS y Windows.
+.DS_Store
+Thumbs.db
+
+# ## Archivos de Logs y Bases de Datos Temporales ##
+# Ignora archivos de registro y bases de datos locales que puedas usar.
+*.log
+*.sqlite3
